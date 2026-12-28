@@ -8,7 +8,7 @@ app = Flask(__name__)
 server = os.getenv('DB_SERVER', 'societe.database.windows.net')  # Nom du serveur Azure
 database = os.getenv('DB_NAME', 'societe')  # Nom de la base de données
 username = os.getenv('DB_USER', 'societe')  # Nom d'utilisateur
-password = os.getenv('DB_PASSWORD', 'Dawser1234')  # Mot de passe
+password = os.environ['DB_PASSWORD']  # Mot de passe
 driver = '{ODBC Driver 18 for SQL Server}'  # S'assurer que le driver est installé
 
 # Chaîne de connexion à la base de données Azure
